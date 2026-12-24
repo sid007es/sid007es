@@ -1,13 +1,23 @@
 <h1 align="center">Hi 👋, I'm Sidharth E S</h1>
-<h3 align="center">Crafting Code and Building Dreams 💻✨🚀</h3>
+<h3 align="center">Open-source tools for debugging AI agents and evaluating model outputs</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sid007es&label=Profile%20views&color=f4aa0b&style=plastic" alt="sid007es" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sid007es" alt="sid007es" /></a> </p>
+## AI developer tools
 
-- 🔭 I’m currently working on **I’m currently working on Python-based projects**
+Try the sample data in your browser or load your own JSON. Each tool runs locally and includes a Node.js command for batch analysis.
 
-- 🌱 I’m currently learning **I’m currently learning flutter and firebase**
+| Project | What to try | Demo |
+| --- | --- | --- |
+| [Rank Regressions](https://github.com/sid007es/rank-regressions) | Change the search cutoff from 3 to 4 to recover a missing password-reset guide. | [Evaluate retrieval](https://sid007es.github.io/rank-regressions/) |
+| [Toolcall Atlas](https://github.com/sid007es/toolcall-atlas) | Find a repeated fare lookup and a call that never returned a result. | [Inspect an agent trace](https://sid007es.github.io/toolcall-atlas/) |
+| [JSON Run Delta](https://github.com/sid007es/json-run-delta) | Compare two model runs and see where a numeric priority became a string. | [Compare outputs](https://sid007es.github.io/json-run-delta/) |
+
+## About me
+
+- 🔭 I’m working on **Python projects and AI evaluation tools**
+
+- 🌱 I’m learning **Flutter and Firebase**
 
 - 💬 Ask me about **anything related to Python and Java**
 
@@ -16,8 +26,8 @@
 - ⚡ Fun fact **I use tabs over spaces**
 
 <p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/sidharth-e-s-9821a8203" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/sidharth-e-s-9821a8203" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/https://auth.geeksforgeeks.org/user/sid_oo7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="https://auth.geeksforgeeks.org/user/sid_oo7" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/sidharth-e-s-9821a8203" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/sidharth-e-s-9821a8203" height="30" width="40" /></a>
+<a href="https://auth.geeksforgeeks.org/user/sid_oo7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="https://auth.geeksforgeeks.org/user/sid_oo7" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
